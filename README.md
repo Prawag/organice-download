@@ -7,7 +7,7 @@
 <p align="center">A Windows app that works offline. Your files stay on your computer, and every sort can be undone.</p>
 
 <p align="center"><a href="https://github.com/Prawag/organice-download/releases/latest"><b>⬇ Download Organice for Windows</b></a><br>
-<sub>Version 1.6 · Windows 10 or 11, 64-bit · 716 MB download · 1.2 GB of free space</sub></p>
+<sub>Version 1.6 · Windows 10 or 11, 64-bit · 616 MB download · 1.2 GB of free space</sub></p>
 
 ![The first page of Organice](pictures/01-start.jpg)
 
@@ -74,7 +74,7 @@ To go on, click **More info**, then **Run anyway**. Your browser may also ask if
   The result must be:
 
   ```
-  C9CAF2D3CD68D08F09BBDCECFFD35B272216A989FF6C57672171D751A4C73A89
+  BD71F600801621ECC41A7041DEEDBE0B06B55141594998C795E4B857AA30878C
   ```
 
 - Some Windows 11 computers have **Smart App Control** switched on. It can block unsigned apps without a "Run anyway" button. Organice can't be installed there for now. Please don't switch that protection off just for this.
