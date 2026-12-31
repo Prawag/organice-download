@@ -7,8 +7,9 @@
 <p align="center"><a href="https://github.com/Prawag/organice-download/releases/latest"><b>⬇ Download Organice for Windows</b></a><br>
 <sub>Version 1.6 · Windows 10 or 11, 64-bit · 616 MB download · 1.2 GB of free space</sub></p>
 
-<p align="center"><a href="video/Organice-launch-film.mp4"><img src="video/cover.jpg" width="270" alt="Cover of the launch film: a yellow note that says Organise everything in just one click"></a><br>
-<a href="video/Organice-launch-film.mp4"><b>▶ Watch the launch film</b></a> <sub>45 seconds, with sound · <a href="video/Organice-launch-film-1080p.mp4?raw=true">full quality</a> · <a href="video/Organice-launch-film.srt">captions</a></sub></p>
+<p align="center"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7544129649367302144/"><img src="video/cover.jpg" width="270" alt="Cover of the launch film: a yellow note that says Organise everything in just one click"></a><br>
+<a href="https://www.linkedin.com/feed/update/urn:li:activity:7544129649367302144/"><b>▶ Watch the launch film on LinkedIn</b></a><br>
+<sub>45 seconds, with sound · or download it: <a href="video/Organice-launch-film.mp4?raw=true">small, 9 MB</a> · <a href="video/Organice-launch-film-1080p.mp4?raw=true">full quality, 25 MB</a> · <a href="video/Organice-launch-film.srt">captions</a></sub></p>
 
 ## Why I made it
 
