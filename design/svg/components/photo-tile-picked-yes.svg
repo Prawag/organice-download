@@ -1,0 +1,27 @@
+<svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_4245_1390)">
+<g clip-path="url(#clip1_4245_1390)">
+<path d="M160 0H0V160H160V0Z" fill="url(#paint0_linear_4245_1390)"/>
+<path d="M80 71C87.1797 71 93 65.1797 93 58C93 50.8203 87.1797 45 80 45C72.8203 45 67 50.8203 67 58C67 65.1797 72.8203 71 80 71Z" fill="#FFF7DC"/>
+<path d="M0 92L36 70L70 88L110 62L160 92V160H0V92Z" fill="#5F8FA0"/>
+<path d="M0 116L44 96L90 114L130 98L160 110V160H0V116Z" fill="#2F5C62"/>
+<path d="M0 138L60 124L120 136L160 128V160H0V138Z" fill="#1E3F42"/>
+</g>
+<path d="M20 9C26.0751 9 31 13.9249 31 20C31 26.0751 26.0751 31 20 31C13.9249 31 9 26.0751 9 20C9 13.9249 13.9249 9 20 9Z" fill="#0B7A67"/>
+<path d="M20 9C26.0751 9 31 13.9249 31 20C31 26.0751 26.0751 31 20 31C13.9249 31 9 26.0751 9 20C9 13.9249 13.9249 9 20 9Z" stroke="white" stroke-width="2"/>
+<path d="M16.2083 20.2708L18.6458 22.7083L23.7917 17.5625" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+</g>
+<path d="M9 2H151C154.866 2 158 5.13401 158 9V151C158 154.866 154.866 158 151 158H9C5.13401 158 2 154.866 2 151V9C2 5.13401 5.13401 2 9 2Z" stroke="#0B7A67" stroke-width="4"/>
+<defs>
+<linearGradient id="paint0_linear_4245_1390" x1="0" y1="0" x2="0" y2="160" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4B90C9"/>
+<stop offset="1" stop-color="#BCD9E8"/>
+</linearGradient>
+<clipPath id="clip0_4245_1390">
+<path d="M0 9C0 4.02943 4.02944 0 9 0H151C155.971 0 160 4.02944 160 9V151C160 155.971 155.971 160 151 160H9C4.02943 160 0 155.971 0 151V9Z" fill="white"/>
+</clipPath>
+<clipPath id="clip1_4245_1390">
+<rect width="160" height="160" rx="9" fill="white"/>
+</clipPath>
+</defs>
+</svg>

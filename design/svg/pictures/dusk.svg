@@ -1,0 +1,17 @@
+<svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_4245_1123)">
+<path d="M160 0H0V160H160V0Z" fill="url(#paint0_linear_4245_1123)"/>
+<path d="M46 64C53.732 64 60 57.732 60 50C60 42.268 53.732 36 46 36C38.268 36 32 42.268 32 50C32 57.732 38.268 64 46 64Z" fill="#FFF3D6"/>
+<path d="M0 104L40 80L76 100L120 72L160 96V160H0V104Z" fill="#6F5585"/>
+<path d="M0 130L50 112L104 128L160 114V160H0V130Z" fill="#3F2F50"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_4245_1123" x1="0" y1="0" x2="0" y2="160" gradientUnits="userSpaceOnUse">
+<stop stop-color="#7466AD"/>
+<stop offset="1" stop-color="#D3A6BB"/>
+</linearGradient>
+<clipPath id="clip0_4245_1123">
+<rect width="160" height="160" fill="white"/>
+</clipPath>
+</defs>
+</svg>
