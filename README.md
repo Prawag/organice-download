@@ -8,7 +8,7 @@
 <sub>Version 1.6 · Windows 10 or 11, 64-bit · 616 MB download · 1.2 GB of free space</sub></p>
 
 <p align="center"><a href="video/Organice-launch-film.mp4"><img src="video/cover.jpg" width="270" alt="Cover of the launch film: a yellow note that says Organise everything in just one click"></a><br>
-<a href="video/Organice-launch-film.mp4"><b>▶ Watch the launch film</b></a> <sub>45 seconds, with sound · <a href="video/Organice-launch-film.srt">captions</a></sub></p>
+<a href="video/Organice-launch-film.mp4"><b>▶ Watch the launch film</b></a> <sub>45 seconds, with sound · <a href="video/Organice-launch-film-1080p.mp4?raw=true">full quality</a> · <a href="video/Organice-launch-film.srt">captions</a></sub></p>
 
 ## Why I made it
 
@@ -229,7 +229,7 @@ flowchart TD
 Most of it is the AI models. They are in the download so that nothing has to be sent to the internet.
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"pie1":"#0B7A67","pie2":"#F0BE62","pie3":"#7FD6C5","pie4":"#565C66","pie5":"#CDD1D6","pie6":"#FFDEA1","pie7":"#16191F","pieStrokeColor":"#FFFFFF","pieOuterStrokeColor":"#C9CDD3","pieOpacity":"1","pieSectionTextColor":"#FFFFFF","pieSectionTextSize":"0px","pieTitleTextColor":"#8A919C","pieLegendTextColor":"#8A919C"}}}%%
+%%{init: {"theme":"base","themeVariables":{"pie1":"#0B7A67","pie2":"#F0BE62","pie3":"#7FD6C5","pie4":"#565C66","pie5":"#CDD1D6","pie6":"#FFDEA1","pie7":"#8A919C","pieStrokeColor":"#FFFFFF","pieOuterStrokeColor":"#C9CDD3","pieOpacity":"1","pieSectionTextColor":"#FFFFFF","pieSectionTextSize":"0px","pieTitleTextColor":"#8A919C","pieLegendTextColor":"#8A919C"}}}%%
 pie showData title Megabytes in the setup file
   "Listening to recordings" : 283
   "Libraries" : 95
